@@ -1,0 +1,10 @@
+class Solution:
+    def findAnagrams(self, s: str, p: str) -> List[int]:
+        output = []
+        n = len(p)
+        loop = len(s) - n + 1
+        target = sorted(p)
+        for i in range(loop):
+            if target == sorted(s[i:i+n]):
+                output.append(i)
+        return output
