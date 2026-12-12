@@ -1,0 +1,8 @@
+def max_num(x):
+    maxi = x[0]
+    length = len(x)
+    for i in range(1,length):
+        if maxi < x[i]:
+            maxi = x[i]
+    return maxi
+print(max_num([2,5,9,1,77,44,2,5,100]))
