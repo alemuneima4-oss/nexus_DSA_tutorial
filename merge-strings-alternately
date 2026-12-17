@@ -1,0 +1,23 @@
+class Solution:
+    def mergeAlternately(self, word1: str, word2: str) -> str:
+        length1 = len(word1)
+        length2 = len(word2)
+        result = ""
+        i1 = 0
+        i2 = 0
+        r = 0
+        if length1 >= length2:
+            r = length1
+        else:
+            r = length2
+
+
+        for i in range(r):
+            if i1 < length1:
+                result += word1[i1]
+                i1 += 1
+            if i2 < length2:
+                result += word2[i2]
+                i2 += 1
+        return result
+        
