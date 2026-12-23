@@ -1,0 +1,15 @@
+class Solution:
+    def isValid(self, s: str) -> bool:
+        stack = []
+        for object in s:
+            if object == "(" or object == "[" or object == "{":
+                stack.append(object)
+            else:
+                if object == ")" and (len(stack) == 0 or stack[-1] != "("):
+                    return False
+                elif object == "]" and (len(stack) == 0 or stack[-1] != "["):
+                    return False
+                if object == "}" and (len(stack) == 0 or stack[-1] != "{"):
+                    return False
+                stack.pop()
+        return stack == []
