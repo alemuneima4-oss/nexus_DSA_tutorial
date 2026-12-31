@@ -1,0 +1,20 @@
+class Solution:
+    def reverseVowels(self, s: str) -> str:
+        voules = ["a","A","e","E","i","I","o","O","u","U"]
+        length = len(s)
+        voulesInS = []
+        voulesIndex = []
+        l = list(s)
+        for i in range(length):
+            if s[i] in voules:
+                voulesInS.append(s[i])
+                voulesIndex.append(i)
+        lenVoules = len(voulesInS)
+        voulereverse = voulesInS[::-1]
+        for i in range(lenVoules):
+            l[voulesIndex[i]] = voulereverse[i]
+
+        return "".join(l) 
+
+        
+        
